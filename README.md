@@ -6,7 +6,7 @@
 
 ---
 
-## 🚀 Professional Profile
+## Professional Profile
 
 I am a **Site Reliability Engineer** with a deep background in **Cybersecurity (WGU)** and Malware Analysis. I specialize in building "Self-Healing" infrastructure and automating security compliance within CI/CD pipelines. My mission is to eliminate toil and ensure that high-scale cloud environments are as secure as they are reliable.
 
@@ -16,25 +16,25 @@ I am a **Site Reliability Engineer** with a deep background in **Cybersecurity (
 
 ---
 
-## 🛠️ Technical Expertise
+## Technical Expertise
 
-### ☁️ Site Reliability & Platform Engineering
+### Site Reliability & Platform Engineering
 - **Container Orchestration:** Hardening and scaling Kubernetes (EKS/GKE) clusters.
 - **Service Mesh & Edge:** Managing traffic and security perimeters via F5, AWS ELB, and Imperva WAF.
 - **Incident Response:** Acting as Incident Commander using `incident.io` to drive blameless post-mortems and automated remediation.
 
-### 🛡️ DevSecOps & Cloud Security
+### DevSecOps & Cloud Security
 - **Compliance Automation:** Mapping HIPAA/HI-TRUST requirements to technical IAM and VPC policies.
 - **Software Supply Chain:** Automated SBOM generation and CI/CD security gating (Trivy, Snyk).
 - **Identity & Access:** Designing least-privilege IAM architectures and automated secret rotation (HashiCorp Vault).
 
-### 💻 Systems Engineering & Tooling
+### Systems Engineering & Tooling
 - **Automation:** Building high-performance CLI tools in **Rust** and **Go** for infrastructure management.
 - **Scripting:** Advanced Python and Bash for systems internals and automated data pipelines.
 
 ---
 
-## 📂 Featured Projects
+## Featured Projects
 
 | Project | Focus | Description |
 | :--- | :--- | :--- |
@@ -45,7 +45,7 @@ I am a **Site Reliability Engineer** with a deep background in **Cybersecurity (
 
 ---
 
-## 🧰 The Stack
+## The Stack
 
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
@@ -58,7 +58,7 @@ I am a **Site Reliability Engineer** with a deep background in **Cybersecurity (
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 I am currently available for **Independent SRE Consulting** and **DevSecOps contracts** for US-based companies looking for nearshore expertise with full time-zone parity.
 
