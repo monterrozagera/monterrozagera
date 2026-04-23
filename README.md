@@ -64,7 +64,7 @@ I am currently available for **Independent SRE Consulting** and **DevSecOps cont
 
 - **LinkedIn:** [/in/gerardo-monterroza](https://www.linkedin.com/in/gerardo-monterroza-8208aa192)
 - **Email:** `monterrozagerardo@icloud.com`
-- **Location:** Tepic, Nayarit, Mexico (CST / MST)
+- **Location:** Mexico (CST / MST)
 
 ---
 
