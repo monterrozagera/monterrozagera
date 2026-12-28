@@ -1,73 +1,75 @@
-# Gerardo Monterroza | Senior SRE & DevSecOps Engineer
+<h1 align="center">Gerardo Monterroza</h1>
 
 <p align="center">
-  <em>Architecting Resilient Systems • Automating Security • Engineering Stability</em>
+  <strong>Senior Site Reliability Engineer &amp; DevSecOps Consultant</strong><br />
+  Founder of <a href="https://rootin-security.com/">RootIn Security</a>
 </p>
 
----
+<p align="center">
+  <a href="https://rootin-security.com/#contact"><img alt="Book a consultation" src="https://img.shields.io/badge/Book_a_consultation-0F766E?style=for-the-badge" /></a>
+  <a href="https://monterrozagera.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/gerardo-monterroza-8208aa192"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+</p>
 
-## Professional Profile
+I build cloud infrastructure that is reliable and secure from the start. I began in security, responding to incidents at Live Nation, investigating digital piracy for the Motion Picture Association, and researching malware on a Trend Micro project. I then moved into cloud and reliability engineering, and founded RootIn Security to bring the two together.
 
-I am a **Site Reliability Engineer** with a deep background in **Cybersecurity (WGU)** and Malware Analysis. I specialize in building "Self-Healing" infrastructure and automating security compliance within CI/CD pipelines. My mission is to eliminate toil and ensure that high-scale cloud environments are as secure as they are reliable.
+I hold a BS in Cybersecurity (WGU) and work in English and Spanish.
 
-- **Infrastructure as Code (IaC):** Developing modular, reusable Terraform and Ansible patterns for zero-drift environments.
-- **Observability:** Implementing SLO-based monitoring using OpenTelemetry, Prometheus, and Dynatrace to turn data into actionable reliability.
-- **DevSecOps:** Integrating automated vulnerability scanning and "Zero-Trust" networking into the heart of the deployment lifecycle.
+## Selected results
 
----
+From my own roles, before and alongside RootIn. Client names are withheld for confidentiality.
 
-## Technical Expertise
+| Work | Outcome |
+| :--- | :--- |
+| **Safer releases** for a US-based SaaS platform | Failed deployments cut from **12% to 1.5%**, problems detected **35% faster**, **98%** of incidents resolved within target |
+| **Data center to AWS** for a regulated US platform | 13 servers and two database clusters moved with **about one hour of downtime** |
+| **Regulated data security** under HIPAA/HITRUST | **2,500+** computers patched and hardened, **80+** cloud desktop users secured |
 
-### Site Reliability & Platform Engineering
-- **Container Orchestration:** Hardening and scaling Kubernetes (EKS/GKE) clusters.
-- **Service Mesh & Edge:** Managing traffic and security perimeters via F5, AWS ELB, and Imperva WAF.
-- **Incident Response:** Acting as Incident Commander using `incident.io` to drive blameless post-mortems and automated remediation.
+## What I do
 
-### DevSecOps & Cloud Security
-- **Compliance Automation:** Mapping HIPAA/HI-TRUST requirements to technical IAM and VPC policies.
-- **Software Supply Chain:** Automated SBOM generation and CI/CD security gating (Trivy, Snyk).
-- **Identity & Access:** Designing least-privilege IAM architectures and automated secret rotation (HashiCorp Vault).
+- **Site reliability engineering:** SLI/SLO design, observability, incident response and blameless postmortems.
+- **DevOps and CI/CD:** pipeline hardening, software supply chain security, GitOps and infrastructure-as-code review.
+- **Platform engineering:** internal developer platforms, policy as code and secure-by-default templates.
+- **Cloud security and compliance:** least-privilege IAM, secret rotation, and HIPAA/HITRUST and SOC 2 controls.
 
-### Systems Engineering & Tooling
-- **Automation:** Building high-performance CLI tools in **Rust** and **Go** for infrastructure management.
-- **Scripting:** Advanced Python and Bash for systems internals and automated data pipelines.
+## Projects
 
----
-
-## Featured Projects
-
-| Project | Focus | Description |
+| Project | Built with | What it does |
 | :--- | :--- | :--- |
-| [**JSDeFr**](https://github.com/monterrozagera/JSDeFr) | **Automation** | A Javascript deobfuscation framework that improved team research productivity by 40%. |
-| [**AWS-SRE-Security**](https://github.com/monterrozagera/AWS-PyScripts) | **DevSecOps** | A collection of evaluation scripts for automated AWS security audits and IAM auditing. |
-| [**rmp4_meta**](https://github.com/monterrozagera/rmp4_meta) | **Systems** | A lightweight, memory-safe **Rust** CLI tool for rapid metadata extraction at scale. |
-| [**pv-chat**](https://github.com/monterrozagera/pvchat) | **Security** | End-to-end encrypted messaging architecture focusing on secure socket communication. |
+| [**JSDeFr**](https://github.com/monterrozagera/JSDeFr) | Python | Deobfuscates JavaScript that hides its strings in shuffled arrays, to speed up malware analysis |
+| [**AWS-PyScripts**](https://github.com/monterrozagera/AWS-PyScripts) | Python | Audits AWS accounts for public S3 buckets, users without MFA, stale access keys and overly permissive IAM policies |
+| [**rmp4_meta**](https://github.com/monterrozagera/rmp4_meta) | Rust | Extracts MP4 metadata from the command line for forensic triage |
 
----
+## Writing
 
-## The Stack
+**Reliability and platform engineering**
+- [Why your Terraform root module is a liability](https://rootin-security.com/blog/terraform-module-structure-for-teams)
+- [Designing SLIs that actually matter](https://rootin-security.com/blog/designing-slis-that-matter)
+- [High-availability AD FS infrastructure on AWS](https://monterrozagera.github.io/ad-fs.html)
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-orange?style=flat&logo=rust)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
+**Cloud security**
+- [Hardening CI/CD pipelines against supply chain attacks](https://rootin-security.com/blog/hardening-cicd-pipelines)
+- [Cloud intrusion via a CI/CD pipeline](https://monterrozagera.github.io/cloud-sec3.html)
+- [IAM privilege escalation](https://monterrozagera.github.io/cloud-sec2.html)
 
----
+**Malware analysis and forensics**
+- [Deobfuscating JavaScript, chapter 1](https://monterrozagera.github.io/deobufscating-javascript1.html)
+- [Forensic analysis of MP4 files](https://monterrozagera.github.io/forensic-analysis-mp4.html)
 
-## Let's Connect
+More on the [RootIn Security blog](https://rootin-security.com/blog) and [my portfolio](https://monterrozagera.github.io/#writing).
 
-I am currently available for **Independent SRE Consulting** and **DevSecOps contracts** for US-based companies looking for nearshore expertise with full time-zone parity.
+## Tools
 
-- **LinkedIn:** [/in/gerardo-monterroza](https://www.linkedin.com/in/gerardo-monterroza-8208aa192)
-- **Email:** `monterrozagerardo@icloud.com`
-- **Location:** Mexico (CST / MST)
+| Area | Tools |
+| :--- | :--- |
+| **Cloud and platform** | AWS, Kubernetes (EKS/GKE), Terraform, Ansible, Packer |
+| **Observability and incidents** | OpenTelemetry, Prometheus, Dynatrace, incident.io |
+| **Security** | HashiCorp Vault, Trivy, Snyk, F5, Imperva WAF |
+| **Languages** | Python, Rust, Go, Bash, PowerShell |
 
----
+## Work with me
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&duration=2000&pause=500&color=00ffe7&center=true&width=440&lines=Automating+the+Future.;Ensuring+Reliability.;Securing+the+Cloud." />
-</p>
+I'm available for independent SRE consulting and remote DevSecOps contracts with US-based organizations. I'm based in Mexico and work US hours.
+
+- **Consulting:** [book a 30-minute consultation](https://rootin-security.com/#contact) or email [hello@rootin-security.com](mailto:hello@rootin-security.com)
+- **Direct:** [monterrozagerardo@icloud.com](mailto:monterrozagerardo@icloud.com)
